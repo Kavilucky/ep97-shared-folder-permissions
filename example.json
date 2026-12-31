@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-12-12T02:00:00+03:00",
+  "user": "intern-01",
+  "tree": [
+    "Отдел",
+    "Отдел/Бланк",
+    "Отдел/Бухгалтерия",
+    "Отдел/Бухгалтерия/Ведомость",
+    "Отдел/Кадры",
+    "Отдел/Договоры"
+  ],
+  "allowed_read": [
+    "Отдел/Бланк"
+  ],
+  "grants": [
+    {
+      "user": "intern-01",
+      "path": "Отдел",
+      "include_children": true,
+      "temporary": false,
+      "expires_at": null,
+      "log": {
+        "actor": "admin-01",
+        "issued_at": "2026-12-11T17:00:00+03:00"
+      }
+    },
+    {
+      "user": "intern-01",
+      "path": "Отдел/Бухгалтерия/Ведомость",
+      "include_children": false,
+      "temporary": true,
+      "expires_at": null,
+      "log": null
+    },
+    {
+      "user": "intern-01",
+      "path": "Отдел/Договоры",
+      "include_children": false,
+      "temporary": true,
+      "expires_at": "2026-12-10T09:00:00+03:00",
+      "log": {
+        "actor": "admin-02",
+        "issued_at": "2026-12-08T09:00:00+03:00"
+      }
+    }
+  ]
+}
